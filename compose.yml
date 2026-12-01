@@ -6,7 +6,7 @@ services:
       POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-postgres}
       POSTGRES_DB: ${POSTGRES_DB:-app_db}
     volumes:
-      - postgres_data:/var/lib/postgresql/data
+      - postgres_data_tableflow:/var/lib/postgresql/data
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-app_db}"]
       interval: 5s
@@ -17,7 +17,7 @@ services:
     image: redis:7-alpine
     command: ["redis-server", "--appendonly", "yes"]
     volumes:
-      - redis_data:/data
+      - redis_data_tableflow:/data
     healthcheck:
       test: ["CMD", "redis-cli", "ping"]
       interval: 5s
@@ -87,5 +87,5 @@ services:
         condition: service_healthy
 
 volumes:
-  postgres_data:
-  redis_data:
+  postgres_data_tableflow:
+  redis_data_tableflow:
