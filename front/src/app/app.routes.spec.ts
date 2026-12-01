@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
 import { routes } from "./app.routes";
+import { LandingPageComponent } from "./features/landing/landing-page.component";
 
 describe("routes", () => {
-  it("redirects the root and unknown paths to login", () => {
-    expect(routes[0]).toMatchObject({ path: '', pathMatch: 'full', redirectTo: 'login' });
+  it("shows the landing page at the root and redirects unknown paths to login", () => {
+    expect(routes[0]).toMatchObject({ path: '', pathMatch: 'full', component: LandingPageComponent });
     expect(routes.at(-1)).toEqual({ path: '**', redirectTo: 'login' });
   });
 

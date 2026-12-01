@@ -1,0 +1,158 @@
+<main class="landing">
+  <header class="site-header">
+    <a class="brand" routerLink="/" aria-label="TableFlow, accueil">
+      <span class="brand__mark" aria-hidden="true">T</span>
+      <span>TableFlow</span>
+    </a>
+
+    <nav class="site-nav" aria-label="Navigation principale">
+      <a href="#avantages">Avantages</a>
+      <a href="#fonctionnement">Fonctionnement</a>
+    </nav>
+
+    <div class="site-header__actions">
+      <a class="site-header__login" routerLink="/login">Connexion</a>
+      <a class="button button--small" routerLink="/register">Créer un compte</a>
+    </div>
+  </header>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero__copy">
+      <p class="eyebrow"><span aria-hidden="true"></span> Le service, enfin synchronisé</p>
+      <h1 id="hero-title">Chaque commande<br />à la bonne <span>place.</span></h1>
+      <p class="hero__description">
+        La salle, la cuisine et les responsables avancent ensemble. Suivez chaque commande et
+        gardez votre équipe connectée, en temps réel.
+      </p>
+      <div class="hero__actions">
+        <a class="button" routerLink="/register">Démarrer avec mon équipe <span aria-hidden="true">→</span></a>
+        <a class="hero__login" routerLink="/login">J’ai déjà un compte</a>
+      </div>
+      <div class="hero__proof">
+        <div class="avatar-stack" aria-hidden="true">
+          <span>S</span><span>C</span><span>R</span>
+        </div>
+        <p><strong>Une équipe, un seul rythme.</strong><br />Du premier envoi au service terminé.</p>
+      </div>
+    </div>
+
+    <div class="hero__visual">
+      <div class="visual-orbit visual-orbit--one" aria-hidden="true"></div>
+      <div class="visual-orbit visual-orbit--two" aria-hidden="true"></div>
+      <article class="order-preview" aria-label="Aperçu du tableau de commandes TableFlow">
+        <header class="order-preview__header">
+          <div>
+            <p class="preview-eyebrow">Espace restaurant</p>
+            <h2>Service du midi</h2>
+          </div>
+          <span class="live-pill"><span aria-hidden="true"></span> En direct</span>
+        </header>
+
+        <div class="preview-summary">
+          <div><strong>12</strong><span>commandes</span></div>
+          <div><strong>04</strong><span>en préparation</span></div>
+          <div><strong>08</strong><span>tables actives</span></div>
+        </div>
+
+        <div class="preview-orders">
+          <div class="preview-orders__heading"><strong>Dernières commandes</strong><span>Tout voir →</span></div>
+          <article class="preview-order">
+            <span class="table-number">04</span>
+            <div class="preview-order__details"><strong>Table 04</strong><span>2 plats · Léa</span></div>
+            <span class="status status--progress">En cours</span>
+          </article>
+          <article class="preview-order">
+            <span class="table-number">08</span>
+            <div class="preview-order__details"><strong>Table 08</strong><span>3 plats · Hugo</span></div>
+            <span class="status status--ready">À valider</span>
+          </article>
+          <article class="preview-order">
+            <span class="table-number">12</span>
+            <div class="preview-order__details"><strong>Table 12</strong><span>1 plat · Inès</span></div>
+            <span class="status status--served">Prête</span>
+          </article>
+        </div>
+
+        <footer class="preview-notice">
+          <span class="preview-notice__icon" aria-hidden="true">✓</span>
+          <span><strong>Tout le monde est à jour</strong><br />Les commandes évoluent en temps réel.</span>
+          <span class="preview-notice__spark" aria-hidden="true">✦</span>
+        </footer>
+      </article>
+      <span class="visual-note visual-note--top" aria-hidden="true">Salle</span>
+      <span class="visual-note visual-note--bottom" aria-hidden="true">Cuisine</span>
+    </div>
+  </section>
+
+  <section class="benefits" id="avantages" aria-labelledby="benefits-title">
+    <div class="section-heading">
+      <p class="eyebrow">Un service plus fluide</p>
+      <h2 id="benefits-title">Moins d’allers-retours.<br /><span>Plus de sérénité.</span></h2>
+      <p>Les bonnes informations au bon endroit, pour que chacun puisse se concentrer sur le service.</p>
+    </div>
+
+    <div class="benefit-grid">
+      <article class="benefit-card">
+        <span class="benefit-card__icon benefit-card__icon--green" aria-hidden="true">↗</span>
+        <h3>Les commandes, sans confusion</h3>
+        <p>La salle transmet les commandes en quelques secondes. Chaque détail reste visible par toute l’équipe.</p>
+        <span class="benefit-card__detail">De la table à la cuisine, sans détour</span>
+      </article>
+      <article class="benefit-card">
+        <span class="benefit-card__icon benefit-card__icon--gold" aria-hidden="true">◷</span>
+        <h3>Un statut toujours à jour</h3>
+        <p>À valider, en préparation ou prête : voyez où en est chaque commande en temps réel.</p>
+        <span class="benefit-card__detail">Chaque étape compte</span>
+      </article>
+      <article class="benefit-card">
+        <span class="benefit-card__icon benefit-card__icon--blue" aria-hidden="true">↗</span>
+        <h3>Une équipe qui se parle</h3>
+        <p>Échangez avec votre équipe dans un chat commun, directement depuis votre espace restaurant.</p>
+        <span class="benefit-card__detail">Toute l’équipe sur la même longueur d’onde</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="workflow" id="fonctionnement" aria-labelledby="workflow-title">
+    <div class="workflow__copy">
+      <p class="eyebrow">Simple dès le premier service</p>
+      <h2 id="workflow-title">Toute l’équipe.<br />Un seul <span>service.</span></h2>
+      <p>Chaque personne dispose de son espace, selon son rôle. Les commandes et les échanges restent liés à votre restaurant.</p>
+      <a class="workflow__link" routerLink="/register">Réunir mon équipe <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="workflow-steps">
+      <article class="workflow-step">
+        <span class="workflow-step__number">01</span>
+        <div><h3>Créez votre espace</h3><p>Inscrivez votre restaurant et invitez votre équipe à vous rejoindre.</p></div>
+        <span class="workflow-step__check" aria-hidden="true">✓</span>
+      </article>
+      <article class="workflow-step">
+        <span class="workflow-step__number">02</span>
+        <div><h3>Envoyez les commandes</h3><p>La salle transmet les plats et leurs détails en quelques clics.</p></div>
+        <span class="workflow-step__check" aria-hidden="true">✓</span>
+      </article>
+      <article class="workflow-step">
+        <span class="workflow-step__number">03</span>
+        <div><h3>Suivez le service ensemble</h3><p>La cuisine met à jour les statuts, tout le monde est au courant.</p></div>
+        <span class="workflow-step__check" aria-hidden="true">✓</span>
+      </article>
+    </div>
+  </section>
+
+  <section class="closing-cta" aria-labelledby="closing-title">
+    <div>
+      <p class="eyebrow">À votre prochain service</p>
+      <h2 id="closing-title">Prêts à vous synchroniser&nbsp;?</h2>
+      <p>Créez votre espace et rassemblez votre équipe autour d’un service plus serein.</p>
+    </div>
+    <a class="button button--light" routerLink="/register">Créer mon espace <span aria-hidden="true">→</span></a>
+  </section>
+
+  <footer class="site-footer">
+    <a class="brand brand--footer" routerLink="/" aria-label="TableFlow, accueil">
+      <span class="brand__mark" aria-hidden="true">T</span><span>TableFlow</span>
+    </a>
+    <p>Un service bien orchestré, ça se partage.</p>
+    <a routerLink="/login">Connexion à mon espace <span aria-hidden="true">→</span></a>
+  </footer>
+</main>
